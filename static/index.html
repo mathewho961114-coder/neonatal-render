@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>新生兒生存數據｜SDG 3.2.2</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<aside class="sidebar">
+  <a class="brand" href="#overview"><span class="brand-mark">✳</span><span>新生兒生存數據<small>NEONATAL DATA EXPLORER</small></span></a>
+  <div class="side-caption">PUBLIC HEALTH DATA</div>
+  <nav aria-label="主要導覽"><a class="active" href="#overview">◫ <span>數據總覽</span></a><a href="#comparison">▤ <span>國家比較</span></a><a href="#history">◷ <span>歷年資料</span></a><a href="#knowledge">✧ <span>認識與行動</span></a><a href="#sources">ⓘ <span>資料與方法</span></a></nav>
+  <div class="side-bottom"><div class="sdg">3</div><div><strong>良好健康與福祉</strong><small>永續發展目標 SDG 3</small></div></div>
+</aside>
+<main id="overview">
+  <header class="top"><div><div class="breadcrumb">全球健康資料 <span>／</span> SDG 3.2.2</div><h1>每一個生命，<br class="mobile-break">都值得被看見。</h1><p>從數據理解新生兒生存狀況，讓改變有跡可循。</p></div><a class="toplink" href="#sources">了解資料來源 <span>↗</span></a></header>
+  <section class="workspace" aria-label="數據探索">
+    <div class="section-head"><div><div class="eyebrow">NEONATAL MORTALITY</div><h2>新生兒死亡率總覽</h2><p>探索 15 個國家的歷年資料及 2030 年目標。</p></div><div class="updated" id="updated">資料載入中</div></div>
+    <div class="filters"><label>國家／地區<select id="country" aria-label="國家或地區"></select></label><label>比較年份<select id="year" aria-label="比較年份"></select></label><button class="download" id="download" type="button">↓　下載資料 CSV</button></div>
+    <div id="error" class="error" role="alert" hidden></div>
+    <div class="dashboard">
+      <div class="left-column"><div class="summary"><div><div class="summary-label" id="selected-label">選定國家</div><div class="summary-title">新生兒死亡率</div><div class="summary-sub" id="interval">資料載入中</div></div><div class="summary-number"><strong id="rate">—</strong><span>每 1,000 名活產</span></div><div class="goal"><span>2030 參考目標</span><strong>≤ 12</strong></div></div>
+        <div class="chart-heading"><div><h3>歷年變化趨勢</h3><p id="trend-caption">以選定國家為範圍</p></div><span class="unit">每 1,000 名活產</span></div>
+        <div class="chart-wrap"><svg id="chart" viewBox="0 0 720 270" role="img" aria-label="新生兒死亡率歷年趨勢圖"></svg></div><div class="legend"><span><i></i>新生兒死亡率</span><span><i class="dashed"></i>SDG 2030 目標 12</span></div>
+      </div>
+      <div class="comparison" id="comparison"><div class="table-heading"><div><h3>國家比較</h3><p>同一年度的點估計值</p></div><span id="table-year"></span></div><div class="table-scroll"><table><thead><tr><th>國家／地區</th><th>死亡率 <small>／1,000 活產</small></th><th>估計區間</th></tr></thead><tbody id="comparison-body"></tbody></table></div><p class="table-note">數值為估計值；區間重疊時不宜過度解讀名次差異。</p></div>
+    </div>
+  </section>
+  <section id="history" class="history content-section"><div class="content-heading"><div><div class="eyebrow">THE NUMBERS</div><h2>歷年資料</h2><p>顯示選定國家的數據，資料年份與估計區間依 WHO 公布為準。</p></div><button id="toggle-history" class="text-button" type="button" aria-expanded="false">展開全部年份　＋</button></div><div class="history-scroll"><table><thead><tr><th>年份</th><th>新生兒死亡率</th><th>估計區間</th><th>資料來源</th></tr></thead><tbody id="history-body"></tbody></table></div></section>
+  <section id="knowledge" class="knowledge content-section"><div><div class="eyebrow">BEYOND THE NUMBERS</div><h2>數據之外，<br>是每一個新生命。</h2><p>死亡率讓我們看見整體趨勢，但無法單獨說明死亡原因。理解在地照護與需求，才能找到適合的改善方向。</p><a href="https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/newborn-health/essential-newborn-care" target="_blank" rel="noopener">探索 WHO 新生兒基本照護 ↗</a></div><div class="knowledge-list"><div><span>01</span><p><strong>出生時的照護</strong>安全分娩、保暖與必要時及時復甦。</p></div><div><span>02</span><p><strong>持續的支持</strong>早期餵養、產後追蹤與適時轉介。</p></div><div><span>03</span><p><strong>更完整的證據</strong>結合當地資料與專業人員，理解服務需求。</p></div></div></section>
+  <footer id="sources"><div><strong>關於資料</strong><p>來源：世界衛生組織全球衛生觀測站（WHO GHO），指標 WHOSIS_000003。資料為估計值，可能不同於各國官方統計。新生兒為出生後未滿 28 天；目標為 2030 年每千名活產 12 人或以下。</p><p>缺少資料不代表零。不能僅依死亡率推論死因或照護品質。比較數據時請留意估計區間和來源方法。</p><a href="https://www.who.int/data/gho/indicator-metadata-registry/imr-details/67" target="_blank" rel="noopener">WHO 指標定義與方法 ↗</a> <a href="https://ghoapi.azureedge.net/api/WHOSIS_000003" target="_blank" rel="noopener">WHO 資料 API ↗</a></div><span>SDG 3.2.2<br>每一個生命都重要。</span></footer>
+</main><script src="/app.js" defer></script>
+</body></html>
